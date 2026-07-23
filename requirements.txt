@@ -1,0 +1,8 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+joblib
+# Optional, if you swap in real XGBoost (see notebooks/02_modeling.py bottom note):
+# xgboost
