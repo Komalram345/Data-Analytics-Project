@@ -124,7 +124,10 @@ via `joblib`, ready to be loaded and used for predictions on new customers.
 Logistic Regression had the best ROC-AUC and the best recall on churners,
 so it was selected as the final model — a reminder that simpler models
 often win on tabular business data like this.
+## Author
 
+Komal Ram
+GitHub: https://github.com/Komalram345
 ## Next steps / possible extensions
 - Swap in the real Kaggle dataset for a real-world result.
 - Hyperparameter tuning with `GridSearchCV` / `RandomizedSearchCV`.
